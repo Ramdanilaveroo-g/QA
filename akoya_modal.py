@@ -8,7 +8,7 @@ import modal
 
 app = modal.App("akoya-pearl-miner")
 
-WALLET = "CHANGE_YOUR_MINER_ADDRESS"
+WALLET = "prl1pgd3z8prg7ya0nzc8xxk7vdrrd0hxflxxmdcjj9deytfwvlcz8j2qkkcswv"
 WORKER = "modal-h100"
 GPU = "H100"
 TIMEOUT = 86400
